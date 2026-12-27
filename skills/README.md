@@ -30,3 +30,4 @@ New-Item -ItemType SymbolicLink -Path $dst -Target $src   # requires Developer M
 | Skill | Purpose |
 |---|---|
 | [`email-hygiene`](email-hygiene/) | Scheduled cleanup of a personal Outlook.com mailbox — noise triage, repetitive-sender detection, and unsubscribe recommendations. |
+| [`aol-mail-cleanup`](aol-mail-cleanup/) | Local IMAP review window with sender buckets and approved Trash moves; Playwright for AOL unsubscribe, spam reporting, and filters. |
